@@ -7,7 +7,7 @@ Synthetic organic chemist at the [Technion – Israel Institute of Technology](h
 A free, open-source chemical structure editor: molecules, reactions and reagent tables. It opens and saves ChemDraw files (CDX, CDXML) and works with Word and LaTeX. In the browser and offline on Windows, Mac and Linux.
 
 [![Latest release](https://img.shields.io/github/v/release/Paivel/reactio-draw?label=Reactio%20Draw&color=2563EB&style=flat-square)](https://github.com/Paivel/reactio-draw/releases/latest)
-[![VS Code extension](https://img.shields.io/visual-studio-marketplace/v/paivel.reactio-latex?label=VS%20Code&color=2563EB&style=flat-square)](https://marketplace.visualstudio.com/items?itemName=paivel.reactio-latex)
+[![VS Code extension](https://img.shields.io/github/v/release/Paivel/vscode-reactio-latex?label=VS%20Code&color=2563EB&style=flat-square)](https://marketplace.visualstudio.com/items?itemName=paivel.reactio-latex)
 
 **[Open in the browser](https://paivel.github.io/reactio-draw/web/)** · [Download](https://github.com/Paivel/reactio-draw/releases/latest) · [Repository](https://github.com/Paivel/reactio-draw) · LaTeX figures in [VS Code](https://github.com/Paivel/vscode-reactio-latex) and [Overleaf](https://github.com/Paivel/reactio-overleaf)
 
